@@ -1,0 +1,1 @@
+This repository contains software tools for modeling progression of diseases, developed within the EuroPOND project (European Progression of Neurological Diseases, funded by the European Union’s Horizon 2020 research and innovation programme under grant agreement No. 666992).
